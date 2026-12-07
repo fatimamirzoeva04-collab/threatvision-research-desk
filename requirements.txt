@@ -1,0 +1,10 @@
+# Step 1: fetching and storing sources
+requests>=2.32,<3
+trafilatura>=2.0,<3
+python-dotenv>=1.0,<2
+
+# Step 2: Claude API (official Anthropic SDK)
+anthropic
+
+# Testing
+pytest>=8,<9
